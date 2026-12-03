@@ -1,0 +1,118 @@
+{"id": "chuong:90#1", "text": "Chương 90: Dụng cụ và thiết bị quang học, nhiếp ảnh, điện ảnh, đo lường, kiểm tra, chính xác, y tế hoặc phẫu thuật; các bộ phận và phụ kiện của chúng"}
+{"id": "chuong:90:cg:1#1", "text": "1. Chương này không bao gồm:"}
+{"id": "chuong:90:cg:1:a#1", "text": "(a) Các mặt hàng sử dụng trong máy, thiết bị hoặc cho các mục đích kỹ thuật khác, bằng cao su lưu hoá trừ cao su cứng (nhóm 40.16), bằng da thuộc hoặc da tổng hợp (nhóm 42.05) hoặc bằng vật liệu dệt (nhóm 59.11);"}
+{"id": "chuong:90:cg:1:b#1", "text": "(b) Băng, đai hoặc các sản phẩm trợ giúp khác bằng vật liệu dệt, có tính đàn hồi được dùng làm dụng cụ để nâng hoặc giữ bộ phận cơ thể (ví dụ, đai nâng dùng cho phụ nữ có thai, băng nâng ngực, băng giữ bụng, băng nẹp khớp hoặc cơ) (Phần XI);"}
+{"id": "chuong:90:cg:1:c#1", "text": "(c) Hàng hóa chịu lửa của nhóm 69.03; "}
+{"id": "chuong:90:cg:1:c#2", "text": "đồ gốm sứ dùng trong phòng thí nghiệm, cho ngành hoá chất hoặc các mục đích kỹ thuật khác, thuộc nhóm 69.09;"}
+{"id": "chuong:90:cg:1:d#1", "text": "(d) Gương thủy tinh, chưa gia công quang học, thuộc nhóm 70.09, hoặc gương bằng kim loại cơ bản hoặc gương bằng kim loại quý, không phải là bộ phận quang học (nhóm 83.06 hoặc Chương 71);"}
+{"id": "chuong:90:cg:1:e#1", "text": "(e) Hàng hóa thuộc nhóm 70.07, 70.08, 70.11, 70.14, 70.15 hoặc 70.17;"}
+{"id": "chuong:90:cg:1:f#1", "text": "(f) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 của Phần XV, bằng kim loại cơ bản (Phần XV) hoặc các loại hàng hóa tương tự bằng plastic (Chương 39); "}
+{"id": "chuong:90:cg:1:f#2", "text": "tuy nhiên, các mặt hàng được thiết kế đặc biệt để sử dụng riêng cho cấy ghép trong y tế, phẫu thuật, nha khoa hoặc thú y được xếp vào nhóm 90.21;"}
+{"id": "chuong:90:cg:1:g#1", "text": "(g) Bơm có gắn các thiết bị đo lường, thuộc nhóm 84.13; "}
+{"id": "chuong:90:cg:1:g#2", "text": "máy đếm hoặc máy kiểm tra hoạt động bằng nguyên lý cân, hoặc cân thăng bằng (nhóm 84.23); "}
+{"id": "chuong:90:cg:1:g#3", "text": "máy nâng hoặc hạ (từ nhóm 84.25 đến 84.28); "}
+{"id": "chuong:90:cg:1:g#4", "text": "các loại máy cắt xén giấy hoặc bìa (nhóm 84.41); "}
+{"id": "chuong:90:cg:1:g#5", "text": "bộ phận điều chỉnh hoặc dụng cụ lắp trên máy công cụ hoặc máy cắt bằng tia nước, thuộc nhóm 84.66, bao gồm các bộ phận có lắp các dụng cụ quang học để đọc thang đo (ví dụ, đầu chia độ \"quang học\") nhưng thực tế chúng không phải là dụng cụ quang học (ví dụ, kính thiên văn thẳng); "}
+{"id": "chuong:90:cg:1:g#6", "text": "máy tính (nhóm 84.70); "}
+{"id": "chuong:90:cg:1:g#7", "text": "van hoặc các thiết bị khác thuộc nhóm 84.81; "}
+{"id": "chuong:90:cg:1:g#8", "text": "máy và các thiết bị (kể cả các thiết bị dùng để chiếu hoặc vẽ mạch điện lên vật liệu bán dẫn có độ nhạy) thuộc nhóm 84.86;"}
+{"id": "chuong:90:cg:1:h#1", "text": "(h) Đèn pha hoặc đèn rọi loại dùng cho xe đạp hoặc xe có động cơ (nhóm 85.12); "}
+{"id": "chuong:90:cg:1:h#2", "text": "đèn điện xách tay thuộc nhóm 85.13; "}
+{"id": "chuong:90:cg:1:h#3", "text": "máy ghi âm, máy tái tạo âm thanh hoặc máy ghi lại âm thanh dùng trong điện ảnh (nhóm 85.19); "}
+{"id": "chuong:90:cg:1:h#4", "text": "đầu từ ghi âm (nhóm 85.22); "}
+{"id": "chuong:90:cg:1:h#5", "text": "camera truyền hình, camera kỹ thuật số và camera ghi hình ảnh (nhóm 85.25); "}
+{"id": "chuong:90:cg:1:h#6", "text": "thiết bị ra đa, các thiết bị dẫn đường bằng sóng vô tuyến hoặc các thiết bị điều khiển từ xa bằng sóng vô tuyến (nhóm 85.26); "}
+{"id": "chuong:90:cg:1:h#7", "text": "đầu nối sợi quang, bó hoặc cáp sợi quang (nhóm 85.36); "}
+{"id": "chuong:90:cg:1:h#8", "text": "các thiết bị điều khiển số thuộc nhóm 85.37; "}
+{"id": "chuong:90:cg:1:h#9", "text": "đèn pha gắn kín của nhóm 85.39; "}
+{"id": "chuong:90:cg:1:h#10", "text": "cáp sợi quang thuộc nhóm 85.44;"}
+{"id": "chuong:90:cg:1:ij#1", "text": "(ij) Đèn pha hoặc đèn rọi thuộc nhóm 94.05;"}
+{"id": "chuong:90:cg:1:k#1", "text": "(k) Các mặt hàng thuộc Chương 95;"}
+{"id": "chuong:90:cg:1:l#1", "text": "(l) Chân đế loại một chân (monopod), hai chân (bipod), ba chân (tripod) và các mặt hàng tương tự của nhóm 96.20"}
+{"id": "chuong:90:cg:1:m#1", "text": "(m) Dụng cụ đo dung tích, được phân loại theo vật liệu cấu thành chúng; "}
+{"id": "chuong:90:cg:1:m#2", "text": "hoặc"}
+{"id": "chuong:90:cg:1:n#1", "text": "(n) Suốt chỉ, ống hoặc các loại lõi tương tự (được phân loại theo vật liệu cấu thành của chúng, ví dụ, nhóm 39.23 hoặc Phần XV)."}
+{"id": "chuong:90:cg:2#1", "text": "2. Theo Chú giải 1 ở trên, các bộ phận và phụ kiện cho các máy, thiết bị, dụng cụ hoặc các mặt hàng của Chương này được phân loại theo các nguyên tắc sau:"}
+{"id": "chuong:90:cg:2:a#1", "text": "(a) Các bộ phận và phụ kiện là hàng hóa thuộc nhóm bất kỳ trong Chương này hoặc Chương 84, 85 hoặc 91 (trừ các nhóm 84.87, 85.48 hoặc 90.33) trong mọi trường hợp được phân loại vào các nhóm riêng của chúng;"}
+{"id": "chuong:90:cg:2:b#1", "text": "(b) Các bộ phận và phụ kiện khác, nếu chỉ dùng hoặc chủ yếu dùng cho một loại máy, thiết bị hoặc dụng cụ riêng biệt, hoặc với một số loại máy, thiết bị hoặc dụng cụ trong cùng một nhóm (kể cả máy, thiết bị hoặc dụng cụ của nhóm 90.10, 90.13 hoặc 90.31) được phân loại theo máy, thiết bị hoặc dụng cụ cùng loại đó;"}
+{"id": "chuong:90:cg:2:c#1", "text": "(c) Tất cả các bộ phận và phụ kiện khác được phân loại trong nhóm 90.33."}
+{"id": "chuong:90:cg:3#1", "text": "3. Các quy định trong Chú giải 3 và 4 của Phần XVI cũng áp dụng đối với Chương này."}
+{"id": "chuong:90:cg:4#1", "text": "4. Nhóm 90.05 không áp dụng cho kính ngắm dùng để lắp vào vũ khí, kính ngắm tiềm vọng để lắp vào tàu ngầm hoặc xe tăng, hoặc kính viễn vọng dùng cho máy, thiết bị, dụng cụ hoặc đồ dùng của Chương này hoặc của Phần XVI; "}
+{"id": "chuong:90:cg:4#2", "text": "kính ngắm và kính viễn vọng như vậy được phân loại vào nhóm 90.13."}
+{"id": "chuong:90:cg:5#1", "text": "5. Tuy nhiên, theo Chú giải này, những dụng cụ, thiết bị hoặc máy quang học dùng để đo hoặc kiểm tra, có thể phân loại ở cả 2 nhóm 90.13 và 90.31 thì phải xếp vào nhóm 90.31."}
+{"id": "chuong:90:cg:6#1", "text": "6. Theo mục đích của nhóm 90.21, thuật ngữ \"các dụng cụ chỉnh hình\" được hiểu là các dụng cụ dùng để:\n"}
+{"id": "chuong:90:cg:6#2", "text": "- Ngăn ngừa hoặc điều chỉnh một số biến dạng của cơ thể; "}
+{"id": "chuong:90:cg:6#3", "text": "hoặc\n"}
+{"id": "chuong:90:cg:6#4", "text": "- Trợ giúp hoặc nẹp giữ các bộ phận cơ thể sau khi bị bệnh, phẫu thuật hoặc bị thương. "}
+{"id": "chuong:90:cg:6#5", "text": "Các dụng cụ chỉnh hình bao gồm cả giày, dép và các đế đặc biệt bên trong của giày, dép được thiết kế để cố định tình trạng sau khi chỉnh hình, với điều kiện là chúng hoặc (1) được làm theo số đo hoặc (2) được sản xuất hàng loạt, dưới hình thức độc dạng và không theo đôi và được thiết kế để dùng cho cả hai chân."}
+{"id": "chuong:90:cg:7#1", "text": "7. Nhóm 90.32 chỉ áp dụng với:"}
+{"id": "chuong:90:cg:7:a#1", "text": "(a) Các thiết bị và dụng cụ dùng để điều khiển tự động dòng chảy, mức, áp suất hoặc các biến số khác của chất lỏng hoặc chất khí, hoặc dùng để điều khiển tự động nhiệt độ, cho dù các hoạt động của chúng có hoặc không phụ thuộc vào sự biến đổi của một hiện tượng điện mà hiện tượng điện đó biến đổi theo yếu tố được điều khiển tự động, chúng được thiết kế để điều chỉnh, và duy trì yếu tố này ở một giá trị mong muốn, được thiết lập để chống lại các yếu tố bất thường, thông qua việc định kỳ hoặc thường xuyên đo lường giá trị thực của nó; "}
+{"id": "chuong:90:cg:7:a#2", "text": "và"}
+{"id": "chuong:90:cg:7:b#1", "text": "(b) Các thiết bị điều chỉnh tự động các đại lượng điện, và các thiết bị hoặc dụng cụ điều khiển tự động các đại lượng phi điện, mà hoạt động của chúng phụ thuộc vào một hiện tượng điện biến đổi theo yếu tố được điều khiển, chúng được thiết kế để điều chỉnh và duy trì yếu tố này ở một giá trị mong muốn, được thiết lập để chống lại các yếu tố bất thường thông qua việc định kỳ hoặc thường xuyên đo lường giá trị thực của nó."}
+{"id": "chuong:90:kq:1#1", "text": "TỔNG QUÁT"}
+{"id": "chuong:90:kq:2#1", "text": "(I) NỘI DUNG VÀ BỐ CỤC CỦA CHƯƠNG"}
+{"id": "chuong:90:kq:3#1", "text": "Chương này bao gồm các loại dụng cụ và thiết bị, theo nguyên tắc, được đặc trưng bởi mức độ hoàn thiện và chính xác cao. "}
+{"id": "chuong:90:kq:3#2", "text": "Hầu hết chúng được sử dụng chủ yếu cho mục đích khoa học (nghiên cứu trong phòng thí nghiệm, phân tích, thiên văn học...), cho công nghiệp hoặc kỹ thuật chuyên ngành (đo lường hoặc kiểm tra, quan sát...) hoặc cho các mục đích y học."}
+{"id": "chuong:90:kq:4#1", "text": "Chương này bao gồm, cụ thể:"}
+{"id": "chuong:90:kq:5#1", "text": "(A) Một nhóm có phạm vi lớn, không chỉ gồm các bộ phận quang học đơn giản thuộc các nhóm 90.01 và 90.02, mà còn bao gồm các dụng cụ và thiết bị quang học, từ kính đeo mắt nhóm 90.04 đến các dụng cụ phức tạp hơn sử dụng trong thiên văn, nhiếp ảnh, điện ảnh hoặc quan sát hiển vi."}
+{"id": "chuong:90:kq:6#1", "text": "(B) Những dụng cụ và thiết bị được thiết kế cho một số mục đích sử dụng nhất định (trắc địa học, khí tượng, đồ hoạ, tính toán, ...)."}
+{"id": "chuong:90:kq:7#1", "text": "(C) Các dụng cụ và thiết bị dùng trong y học, phẫu thuật, nha khoa hoặc thú y hoặc cho các mục đích liên quan (chụp X quang, liệu pháp vận động, liệu pháp oxy, khoa chỉnh hình, lắp bộ phận giả, ...)"}
+{"id": "chuong:90:kq:8#1", "text": "(D) Những máy móc, dụng cụ và thiết bị dùng để kiểm tra vật liệu."}
+{"id": "chuong:90:kq:9#1", "text": "(E) Dụng cụ và thiết bị phòng thí nghiệm."}
+{"id": "chuong:90:kq:10#1", "text": "(F) Một nhóm có phạm vi lớn bao gồm những dụng cụ và máy móc đo lường, kiểm tra hoặc điều chỉnh tự động, sử dụng hoặc không sử dụng các phương pháp quang học hoặc điện và đặc biệt cả những máy móc, dụng cụ thuộc nhóm 90.32 như định nghĩa ở Chú giải 7 của Chương này."}
+{"id": "chuong:90:kq:11#1", "text": "Một số dụng cụ và thiết bị này được nêu rõ trong một số nhóm như các kính hiển vi quang học phức hợp (nhóm 90.11), kính hiển vi điện tử (nhóm 90.12), các dụng cụ và thiết bị khác thuộc loại này do những mô tả chưng tại các nhóm có liên quan đến một ngành khoa học, ngành công nghiệp đặc thù,... (ví dụ, các dụng cụ thiên văn thuộc nhóm 90.05, các dụng cụ và thiết bị dùng để quan trắc thuộc nhóm 90.15, các máy tia X,..., các thiết bị thuộc nhóm 90.22). "}
+{"id": "chuong:90:kq:11#2", "text": "Chương này cũng bao gồm thiết bị chân không sử dụng trong y học, phẫu thuật, nha khoa hoặc thú y (nhóm 90.18)."}
+{"id": "chuong:90:kq:12#1", "text": "Có một số ngoại lệ đối với nguyên tắc chung là các dụng cụ và thiết bị thuộc Chương này là những loại có độ chính xác cao. "}
+{"id": "chuong:90:kq:12#2", "text": "Ví dụ, Chương này cũng bao gồm những kính bảo hộ thông thường (nhóm 90.04), các kính lúp và các kính tiềm vọng không phóng to (nhóm 90.13), các thước chia độ và thước học sinh (nhóm 90.17), các ẩm kế có tính chất trang trí không kể đến độ chính xác của chúng (nhóm 90.25)."}
+{"id": "chuong:90:kq:13#1", "text": "Ngoại trừ những loại trừ tại Chú giải 1 Chương này (như vòng đệm và miếng đệm bằng cao su hoặc bằng da, và các màng bằng da dùng trong đồng hồ đo), thiết bị, dụng cụ và các bộ phận của chúng thuộc Chương này có thể bằng bất kỳ vật liệu nào (kể cả kim loại quý hoặc kim loại bọc dát kim loại quý, các đá quý hoặc đá bán quý (đá tự nhiên, tổng hợp hoặc tái tạo))."}
+{"id": "chuong:90:kq:14#1", "text": "(II) MÁY MÓC, THIẾT BỊ CHƯA HOÀN CHỈNH HOẶC CHƯA HOÀN THIỆN..."}
+{"id": "chuong:90:kq:15#1", "text": "(Xem Quy tắc 2(a))"}
+{"id": "chuong:90:kq:16#1", "text": "Với điều kiện máy móc, thiết bị đã có đặc trưng cơ bản của sản phẩm hoàn chỉnh hoặc hoàn thiện, khi đó máy móc, thiết bị hoặc dụng cụ chưa hoàn chỉnh hoặc chưa hoàn thiện được phân loại cùng với những sản phẩm đã hoàn chỉnh hoặc hoàn thiện (ví dụ, một máy ảnh hoặc một kính hiển vi không có bộ phận quang học của nó hoặc một thiết bị đo lượng điện được cung cấp không có thiết bị đếm tổng của nó)."}
+{"id": "chuong:90:kq:17#1", "text": "(III) BỘ PHẬN VÀ PHỤ KIỆN"}
+{"id": "chuong:90:kq:18#1", "text": "(Chú giải 2 của Chương)"}
+{"id": "chuong:90:kq:19#1", "text": "Theo Chú giải 1 của Chương này, các bộ phận hoặc phụ tùng được xác định là chỉ sử dụng hoặc sử dụng chủ yếu cho máy móc, thiết bị hoặc dụng cụ của Chương này được phân loại cùng với máy móc, thiết bị đó,..."}
+{"id": "chuong:90:kq:20#1", "text": "Tuy nhiên, quy tắc này không áp dụng với:"}
+{"id": "chuong:90:kq:21#1", "text": "(1) Các bộ phận hoặc phụ tùng mà bản thân chúng tạo thành những mặt hàng thuộc nhóm cụ thể của Chương này hay các Chương 84, Chương 85 hoặc Chương 91 (trừ các nhóm 84.87, 85.48 hoặc 90.33). "}
+{"id": "chuong:90:kq:21#2", "text": "Ví dụ, bơm chân không cho kính hiển vi điện tử vẫn được phân loại là bơm thuộc nhóm 84.14; "}
+{"id": "chuong:90:kq:21#3", "text": "máy biến điện, nam châm điện, tụ điện, điện trở, rơle, đèn hoặc van đèn điện... vẫn được phân loại vào Chương 85; "}
+{"id": "chuong:90:kq:21#4", "text": "những bộ phận quang học thuộc nhóm 90.01 hoặc 90.02 vẫn thuộc các nhóm đã nêu bất kể chúng được sử dụng cho dụng cụ hoặc thiết bị nào; "}
+{"id": "chuong:90:kq:21#5", "text": "máy đồng hồ thời gian và đồng hồ cá nhân luôn được phân loại vào Chương 91; "}
+{"id": "chuong:90:kq:21#6", "text": "máy ảnh thuộc nhóm 90.06 dù chúng thuộc loại được thiết kế để sử dụng với một dụng cụ khác (hiển vi, stroboscope (tần kế, máy hoạt nghiệm)...)."}
+{"id": "chuong:90:kq:22#1", "text": "(2) Các bộ phận hoặc phụ tùng có thể sử dụng cho nhiều loại máy móc, dụng cụ hoặc thiết bị ở các nhóm khác nhau thuộc Chương này đều được phân loại vào nhóm 90.33, trừ khi đó là những dụng cụ hoàn chỉnh được nêu trong một nhóm khác (xem đoạn (1) ở trên)."}
+{"id": "chuong:90:kq:23#1", "text": "(IV) MÁY MÓC, THIẾT BỊ ĐA CHỨC NĂNG HOẶC TỔ HỢP MÁY MÓC, THIẾT BỊ,..; "}
+{"id": "chuong:90:kq:23#2", "text": "BỘ PHẬN CHỨC NĂNG"}
+{"id": "chuong:90:kq:24#1", "text": "(Chú giải 3 của Chương)"}
+{"id": "chuong:90:kq:25#1", "text": "Chú giải 3 nêu rõ các quy định của Chú giải 3 và 4 Phần XVI cũng áp dụng cho Chương này (xem các Phần (VI) và (VII) của Chú giải tổng quát Phần XVI)."}
+{"id": "chuong:90:kq:26#1", "text": "Thông thường, máy móc đa chức năng được phân loại theo chức năng chính của máy đó."}
+{"id": "chuong:90:kq:27#1", "text": "Máy móc đa chức năng có thể thực hiện nhiều thao tác khác nhau."}
+{"id": "chuong:90:kq:28#1", "text": "Theo Chú giải 3 Phần XVI khi không thể xác định chức năng chính, và khi không có yêu cầu khác, thì phải áp dụng Quy tắc 3 (c)."}
+{"id": "chuong:90:kq:29#1", "text": "Tổ hợp máy móc hoặc thiết bị gồm từ 2 máy móc hoặc thiết bị khác nhau trở lên, được lắp ráp cùng với nhau để tạo thành một tổng thể, lần lượt hoặc đồng thời thực hiện chức năng riêng lẻ mà chức năng này bổ trợ và được mô tả ở các nhóm khác nhau của Chương này, thì được phân loại theo chức năng chính của tả hợp máy móc hoặc thiết bị."}
+{"id": "chuong:90:kq:30#1", "text": "Theo mục đích của các nội dung trên, máy móc hoặc thiết bị khác nhau được lắp ráp cùng nhau để thành một tổ hợp khi lắp ráp một máy này vào máy móc khác hoặc gắn một máy này vào một máy khác hoặc gắn trên cùng một nền chung hoặc một khung chung hoặc trong một buồng chứa chung."}
+{"id": "chuong:90:kq:31#1", "text": "Bộ phận lắp ráp của máy móc hoặc thiết bị không được lắp cùng nhau để tạo thành một tổ hợp trừ khi máy móc hoặc thiết bị được thiết kế để gắn cố định với nhau hoặc gắn với một đế, khung, buồng chung."}
+{"id": "chuong:90:kq:32#1", "text": "Điều này loại trừ bộ phận lắp ráp mang tính chất tạm thời hoặc không được thường xuyên lắp ráp thành máy móc, thiết bị tổ hợp,..."}
+{"id": "chuong:90:kq:33#1", "text": "Đế, khung hoặc buồng chứa có thể được kèm theo bánh để tổ hợp máy móc hoặc thiết bị có thể di chuyển theo yêu cầu khi sử dụng, với điều kiện chúng không mang đặc trưng của một sản phẩm (ví dụ, xe cộ) được mô tả cụ thể hơn tại một nhóm khác của Danh mục."}
+{"id": "chuong:90:kq:34#1", "text": "Sàn, đế cứng, tường, vách ngăn, trần,... thậm chí được lắp ghép đặc biệt để chứa máy móc hoặc thiết bị thì không được xem xét như một đế chung kết nối những máy móc hoặc thiết bị đó để tạo thành một tổng thể."}
+{"id": "chuong:90:kq:35#1", "text": "Chú giải 3, Phần XVI không áp dụng đối với tổ hợp máy móc hoặc thiết bị thuộc một nhóm cụ thể nào đó."}
+{"id": "chuong:90:kq:36#1", "text": "Chương này bao gồm, như các bộ phận chức năng, dụng cụ hoặc thiết bị điện (bao gồm cả điện tử) tạo thành một hệ thống đo từ xa bằng kỹ thuật tương tự hay bằng kỹ thuật số."}
+{"id": "chuong:90:kq:37#1", "text": "Những thiết bị chủ yếu đó bao gồm:"}
+{"id": "chuong:90:kq:38#1", "text": "(I) Các thiết bị ở đầu truyền:"}
+{"id": "chuong:90:kq:39#1", "text": "(i) Một máy dò chính (bộ chuyển đổi, máy phát, máy biến đổi điện liên biến số, v.v...) biến đổi một đại lượng nào đó cần phải đo, không phụ thuộc tính chất, thành một tín hiệu số, điện áp hoặc thành một dòng điện."}
+{"id": "chuong:90:kq:40#1", "text": "(ii) Một thiết bị khuếch đại đo lường, phát và thu tín hiệu cơ bản mà (nếu cần) có thể nâng dòng điện, điện áp hoặc tín hiệu số lên mức yêu cầu nhờ thiết bị phát bằng xung động hoặc bộ điều biến tần số."}
+{"id": "chuong:90:kq:41#1", "text": "(iii) Một thiết bị phát xung động hoặc bộ điều biến tần số truyền tín hiệu tương tự hoặc tín hiệu số đến trạm khác."}
+{"id": "chuong:90:kq:42#1", "text": "(II) Các thiết bị ở đầu nhận:"}
+{"id": "chuong:90:kq:43#1", "text": "(i) Một thiết bị nhận xung động, điều biến tần số hoặc tín hiệu số: biến đổi thông tin truyền đến thành tín hiệu tương tự hoặc tín hiệu số."}
+{"id": "chuong:90:kq:44#1", "text": "(ii) Một thiết bị khuếch đại hoặc biến đổi đo lường để, nếu cần, thì khuyếch đại tín hiệu tương tự hoặc tín hiệu số."}
+{"id": "chuong:90:kq:45#1", "text": "(iii) Những thiết bị báo hoặc thiết bị ghi đã định cỡ tùy theo đại lượng ban đầu và được gắn thiết bị báo cơ học hoặc biểu thị quang điện tử."}
+{"id": "chuong:90:kq:46#1", "text": "Những hệ thống đo từ xa được ứng dụng chủ yếu trong các đường ống sản xuất dầu, khí đốt, nước và các hệ thống xử lý chất thải và trong các hệ thống quản lý môi trường."}
+{"id": "chuong:90:kq:47#1", "text": "Các thiết bị truyền và thu nhận có dây hoặc vụ tuyến để đo từ xa vẫn được phân loại trong các nhóm tương ứng của chúng (nhóm 85.17, 85.25 hoặc 85.27 tùy trường hợp) trừ khi chúng được kết hợp như một thiết bị đơn lẻ với những thiết bị nêu ở mục (I) và (II) trên hoặc nếu cả tổ hợp tạo thành một bộ phận chức năng theo nội dung Chú giải 3 của Chương 90; "}
+{"id": "chuong:90:kq:47#2", "text": "thiết bị hoàn chỉnh được phân loại trong Chương này."}
+{"id": "chuong:90:kq:48#1", "text": "Ngoài các loại trừ được nêu trong nội dung của Chú giải Chi tiết, Chương này không bao gồm các sản phẩm sau đây:"}
+{"id": "chuong:90:kq:49#1", "text": "(a) Các loại sản phẩm sử dụng trong các máy móc, thiết bị hoặc các ứng dụng kỹ thuật khác làm bằng cao su lưu hoá trừ cao su cứng (nhóm 40.16), bằng da thuộc hay da thuộc tổng hợp (nhóm 42.05) hoặc bằng vật liệu dệt (nhóm 59.11)."}
+{"id": "chuong:90:kq:50#1", "text": "(b) Các bộ phận có công dụng chung, được định nghĩa trong Chú giải 2 của Phần XV, bằng kim loại cơ bản (Phần XV) hoặc các mặt hàng tương tự bằng plastic (Chương 39)."}
+{"id": "chuong:90:kq:51#1", "text": "c) Các máy nâng hạ (từ nhóm 84.25 đến 84.28 và 84.86); "}
+{"id": "chuong:90:kq:51#2", "text": "phụ kiện để điều chỉnh thao tác hoặc các công cụ ở các máy công cụ hoặc máy cắt bằng tia nước, thuộc nhóm 84.66, gồm cả các phụ kiện có đầu đọc quang học dùng để đọc chỉ số cân (ví dụ các đầu phân chia “quang học”) nhưng không gồm các bộ phận mà bản thân đã là các thiết bị quang học (ví dụ như các kính thiên văn thẳng); "}
+{"id": "chuong:90:kq:51#3", "text": "các thiết bị ra đa, các máy liên lạc vô tuyến trợ giúp trong hàng hải hoặc các máy vô tuyến điều khiển từ xa (nhóm 85.26)."}
+{"id": "chuong:90:kq:52#1", "text": "(d) Tàu vũ trụ có trang bị các dụng cụ hoặc thiết bị thuộc Chương này (nhóm 88.02)."}
+{"id": "chuong:90:kq:53#1", "text": "(e) Đồ chơi, thiết bị trò chơi, dụng cụ thể thao và các sản phẩm khác của Chương 95, và các bộ phận, phụ tùng của chúng."}
+{"id": "chuong:90:kq:54#1", "text": "(f) Các dụng cụ đo công suất được phân loại theo vật liệu cấu thành."}
+{"id": "chuong:90:kq:55#1", "text": "(g) Các cuộn, lõi hoặc các lõi cuốn tương tự (được phân loại theo vật liệu cấu thành, ví dụ trong nhóm 39.23 hoặc Phần XV)."}
